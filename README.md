@@ -12,6 +12,13 @@ To write a yacc program to recognize a valid arithmetic expression that uses ope
 7.	Compile these with the C compiler as gcc lex.yy.c y.tab.c
 8.	Enter an arithmetic expression as input and the tokens are identified as output.
 # PROGRAM
+
+<img width="633" height="349" alt="image" src="https://github.com/user-attachments/assets/da2e2ea0-8eea-4207-b99f-df6858e79576" />
+
+<img width="403" height="624" alt="image" src="https://github.com/user-attachments/assets/a2cfaed4-b878-4678-bd04-1cc3cfbc8c5f" />
+
 # OUTPUT
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-03 at 10 27 48 PM" src="https://github.com/user-attachments/assets/cc042cb4-04ae-476a-9b96-1dcf26d81f71" />
+
 # RESULT
 A YACC program to recognize a valid arithmetic expression that uses operator +,-,* and / is executed successfully and the output is verified.
